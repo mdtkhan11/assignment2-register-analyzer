@@ -23,6 +23,7 @@ section .text
 global main
 main:
 ;========Task 1 =========
+mov rbp,rsp
 mov rax,[value_a]
 mov rbx,[value_b]
 mov rcx, [value_c]
@@ -73,6 +74,5 @@ mov [xor_result], al
 mov al, [bit_a]
 not al  ;Part d: NOT
 mov [not_result], al
-pop rbx
 xor eax, eax
 ret
