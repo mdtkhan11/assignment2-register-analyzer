@@ -22,6 +22,7 @@ not_result resb 1
 section .text
 global main
 main:
+    mov rbp, rsp; for correct debugging
 ;======== Task 1: Register Assignment ========
 mov rbp,rsp
 mov rax,[value_a]
