@@ -28,3 +28,28 @@ mov rbx,[value_b]
 mov rcx, [value_c]
 mov al, [byte_data]
 mov dx, [word_data]
+;========Task 2 =========
+mov rax, 0x123456789ABCDEF0
+mov al, 0x55
+mov ax, 0x1122
+mov eax, 0xAABBCCDD
+;======== Adressing modes =======
+mov rax, rbx ;Register addresing
+mov rcx, 100 ;Immediate addressing
+mov rdx, 0x1234 
+mov rax,[numbers] ;Direct memory addressing
+mov [direct_result], rax
+lea rbx, [numbers] ;Indirect addresing
+mov rax, [rbx]
+mov [indirect_result], rax
+lea rbx, [numbers] ; Based indexed addresing
+mov rcx, 2
+mov rax, [rbx + rcx * 8] ;Displacement addresing
+mov [indexed_result], rax
+mov rax, [rbx + 8]
+mov [second_result], rax
+mov rax, [rbx + 16]
+mov [third_result], rax ;third element = 20
+mov rcx, 4
+mov rax, [rbx + rcx * 8]
+mov [fifth_result], rax ;fifth element = 50
