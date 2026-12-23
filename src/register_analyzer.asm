@@ -53,3 +53,26 @@ mov [third_result], rax ;third element = 20
 mov rcx, 4
 mov rax, [rbx + rcx * 8]
 mov [fifth_result], rax ;fifth element = 50
+;=========Processor flags=========
+mov rax, 25
+sub rax, 25; rax = 0 zf = 1
+mov ax, 3
+sub ax, 5 ;cf = 1 sf = 1
+mov al, 127
+add al, 1 ;of = 1 sf = 1
+;=========== Bitwise operations ========
+mov al, [bit_a]
+and al, [bit_b] ;Part a:AND
+mov [and_result], al
+mov al, [bit_a]  ;Part b: OR
+or al, [bit_b]
+mov [or_result], al
+mov al, [bit_a]
+xor al, [bit_b] ;Part c:XOR
+mov [xor_result], al
+mov al, [bit_a]
+not al  ;Part d: NOT
+mov [not_result], al
+pop rbx
+xor eax, eax
+ret
